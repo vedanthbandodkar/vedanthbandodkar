@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋 I’m Vedanth, a developer passionate about building scalable solutions, exploring new technologies, and solving real-world problems through code
+Hi 👋 I’m Vedanth, a developer passionate about building scalable solutions, exploring new technologies, and solving real-world problems through code. Working on building my own startup
 
 
 ## 🌐 Socials:
